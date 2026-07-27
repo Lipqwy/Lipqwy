@@ -28,7 +28,7 @@ Estou construindo minha base como desenvolvedor backend, aprendendo na prática 
 - **Estoque de Embalagens** — Sistema de estoque com Flask + MongoDB, focado em aprender boas práticas passo a passo
 - **Ferreira Lanches** — Site front-end para uma lanchonete de São Paulo, com tema escuro e detalhes em vermelho
 - **WhatsApp Bot** — Automação via Selenium integrada a um modelo de IA (Groq/Llama)
-- **Cenas p5.js** — Animações criativas interativas (cenário subaquático com água-viva, algas e botões interativos)
+
 
 ---
 
